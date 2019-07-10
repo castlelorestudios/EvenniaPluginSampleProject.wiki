@@ -8,3 +8,8 @@ Once communications have been established and the user has been authenticated th
 <img src="https://raw.githubusercontent.com/wiki/castlelorestudios/EvenniaPluginSampleProject/images/EvenniaPlugin1920x1080-2.png" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
+The following UI elements represent information retrieved from the Evennia server:
+* The Evennia user is displayed in the top left corner
+* The room and possibles exists is displayed on the lower left
+* The user's Evennia messages are displayed in the bottom right of the screen
+
