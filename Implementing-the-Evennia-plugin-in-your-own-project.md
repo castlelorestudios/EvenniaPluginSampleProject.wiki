@@ -12,7 +12,6 @@ The following components should be implemented for your project. The GameMode ne
 
 ### EvenniaGameMode
 The Evennia GameMode class sets the name values of the various classes and sets the PlayerState object values in the controller.  
-
 <img src="https://raw.githubusercontent.com/wiki/castlelorestudios/EvenniaPluginSampleProject/images/GameModeSettings.png" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
 
