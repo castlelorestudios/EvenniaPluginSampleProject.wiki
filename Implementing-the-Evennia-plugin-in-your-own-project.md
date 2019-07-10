@@ -10,6 +10,9 @@ Migrate the Evennia folder in the sample project to your own project. You could 
 ## Implementing the Evennia components for your project. 
 The following components should be implemented for your project. The GameMode needs to be set to EvenniaGameMode. This will set the following default classes for the game. Refer to the Architecture page to understand how the various classes interact. 
 
+<img src="https://raw.githubusercontent.com/wiki/castlelorestudios/EvenniaPluginSampleProject/images/EvenniaComponents.png" 
+alt="IMAGE ALT TEXT HERE" border="10" /></a>
+
 ### EvenniaGameMode
 The Evennia GameMode class sets the name values of the various classes and sets the PlayerState object values in the controller.  
 
