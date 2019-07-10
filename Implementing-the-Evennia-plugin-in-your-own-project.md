@@ -22,3 +22,5 @@ The GameState class serves an important role in implementing the EvenniaActorCom
 ### EvenniaActorComponent
 The Evennia Actor component is the heart of the communications between the Evennia Server and Unreal Engine. It has the function of sending messages to Evennia on behalf of each player, to retrieve and parse messages from Evennia and to keep the network connections of each player with Evennia alive. 
 
+### EvenniaRoomComponent
+The Evennia Room component can be used to attach to any room or location that you want to use to trigger a message to Evennia. To configure the room component, adjust the "room" and "command" variables. The "room" variable is the value that the location is known as to the Evennia server, and the "command" is the exit name that will be sent to Evennia when a player triggers the collision on the room actor. 
