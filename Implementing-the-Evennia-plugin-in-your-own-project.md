@@ -12,8 +12,11 @@ The following components should be implemented for your project. The GameMode ne
 
 ### EvenniaGameMode
 The Evennia GameMode class sets the name values of the various classes and sets the PlayerState object values in the controller.  
+
+
 <img src="https://raw.githubusercontent.com/wiki/castlelorestudios/EvenniaPluginSampleProject/images/GameModeSettings.png" 
 alt="IMAGE ALT TEXT HERE" border="10" /></a>
+
 
 ### EvenniaController
 The EvenniaController provides the necessary communication between the clients and the server. When clients send information to Evennia it has to pass through the EvenniaController, which will send it to the EvenniaActorComponent that is attached to the GameState
