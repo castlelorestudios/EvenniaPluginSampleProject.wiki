@@ -11,6 +11,14 @@ Migrate the Evennia folder in the sample project to your own project. You could 
 The following components should be implemented for your project. The GameMode needs to be set to EvenniaGameMode. This will set the following default classes for the game. 
 
 
-### GameMode information
-The GameMode provides the necessary communication between the 
+### GameMode
+The GameMode provides the necessary communication between the clients and the server. When clients send information to Evennia it has to pass through the GameMode, which will send it to the EvenniaActorComponent that is attached to the GameState
+
+
+### GameState 
+The GameState class serves an important role in implementing the EvenniaActorComponent and to interface with the various clients' PlayerState classes.
+
+
+### EvenniaActorComponent
+The Evennia Actor component is the heart of the communications between the Evennia Server and Unreal Engine. It has the function of sending messages to Evennia on behalf of each player, to retrieve and parse messages from Evennia and to keep the network connections of each player with Evennia alive. 
 
